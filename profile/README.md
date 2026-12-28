@@ -11,7 +11,7 @@ The project is built as a modular, event-driven system with dedicated services f
 - Users, roles, permissions, login attempts, and access bans
 - Problem statements, test cases, and per-problem statistics
 - Asynchronous submission processing through Apache Kafka
-- Distributed judge workers and sandboxed code execution
+- Distributed judge workers and isolated code execution
 - Real-time verdict streaming through Server-Sent Events
 - Internal gRPC communication between services
 - Redis-based revocation, ban, and distributed-state support
@@ -44,7 +44,7 @@ Browser
                           │
                           └── judge-worker
                                   │
-                                  └── judge-server sandbox
+                                  └── judge-server
 ```
 
 ## Repositories
@@ -56,17 +56,18 @@ Browser
 | [`oj-identity-service`](https://github.com/My-Online-Judge/oj-identity-service) | Authentication and identity service with users, roles, permissions, OAuth, JWT, and security controls |
 | [`oj-problem-service`](https://github.com/My-Online-Judge/oj-problem-service) | Problem, test case, judge specification, and problem statistics service |
 | [`oj-submission-service`](https://github.com/My-Online-Judge/oj-submission-service) | Submission lifecycle, judge dispatching, verdict recording, SSE streaming, and judge-server registry |
-| [`judge-worker`](https://github.com/My-Online-Judge/judge-worker) | Kafka-based worker that dispatches submissions to judge sandboxes and publishes verdicts |
+| [`judge-worker`](https://github.com/My-Online-Judge/judge-worker) | Kafka-based worker that sends submissions to judge-server over gRPC and publishes verdicts |
 | [`oj-common`](https://github.com/My-Online-Judge/oj-common) | Shared Java library for security, JWT verification, Redis, gRPC, events, and API responses |
 | [`judge-deployment`](https://github.com/My-Online-Judge/judge-deployment) | Docker Compose stack for running the complete Online Judge platform |
 | [`judge-api`](https://github.com/My-Online-Judge/judge-api) | Archived predecessor of the separated submission service |
-| [`judge-server`](https://github.com/My-Online-Judge/judge-server) | Legacy judge server component |
+| [`judge-server`](https://github.com/My-Online-Judge/judge-server) | Go gRPC server that compiles and runs submitted code and returns a verdict per test case |
 
 ## Technology Stack
 
 - **Frontend:** Vue 3, Vite, and Nginx
 - **Backend:** Java 17, Spring Boot, and Spring Cloud Gateway
 - **Worker services:** Python
+- **Judge server:** Go and gRPC
 - **Databases:** PostgreSQL
 - **Messaging:** Apache Kafka
 - **Caching and coordination:** Redis
@@ -75,7 +76,7 @@ Browser
 - **Authentication:** JWT, RSA, JWKS, and Google OAuth
 - **Observability:** Prometheus, OpenTelemetry, and Jaeger
 - **Deployment:** Docker Compose
-- **Code execution:** Isolated judge-server sandboxes
+- **Code execution:** judge-server with seccomp, resource limits, and a separate user per job
 
 ## Project Goals
 

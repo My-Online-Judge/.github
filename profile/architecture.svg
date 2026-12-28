@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1616" height="650" viewBox="0 0 1616 650">
+<style>text{font-family:'IBM Plex Sans',system-ui,sans-serif}.m{font-family:'JetBrains Mono',ui-monospace,monospace}</style><defs><marker id="b" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1L8.6 5L2 9" fill="none" stroke="#0060d1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="g" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M2 1L8.6 5L2 9" fill="none" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1b3a6b" flood-opacity=".14"/></filter></defs>
+<rect width="1616" height="650" rx="14" fill="#f7fafd"/>
+<text x="36" y="56" font-size="26" fill="#0f1729" font-weight="600" text-anchor="start">my-oj architecture</text>
+<text x="36" y="82" font-size="15.5" fill="#2a3342" font-weight="400" text-anchor="start">The blue line is one submission, from the browser to the judge and back.</text>
+<rect x="36" y="242" width="123" height="119" rx="9" fill="#fff" stroke="#c3c9d3" />
+<text x="51" y="270" font-size="15.5" fill="#0f1729" font-weight="600" text-anchor="start">Browser</text>
+<text x="51" y="292" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">Vue 3, Monaco</text>
+<rect x="224" y="112" width="127" height="75" rx="9" fill="#fff" stroke="#c3c9d3" />
+<text x="239" y="140" font-size="15.5" fill="#0f1729" font-weight="600" text-anchor="start">judge-portal</text>
+<text x="239" y="162" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">UI, nginx</text>
+<rect x="224" y="242" width="127" height="119" rx="9" fill="#fff" stroke="#c3c9d3" />
+<text x="239" y="270" font-size="15.5" fill="#0f1729" font-weight="600" text-anchor="start">Edge</text>
+<text x="239" y="292" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">Traefik, TLS,</text>
+<text x="239" y="309" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">security headers</text>
+<rect x="416" y="242" width="135" height="119" rx="9" fill="#fff" stroke="#c3c9d3" />
+<text x="431" y="270" font-size="15.5" fill="#0f1729" font-weight="600" text-anchor="start">api-gateway</text>
+<text x="431" y="292" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">Routing,</text>
+<text x="431" y="309" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">authentication</text>
+<rect x="431" y="326" width="53.8" height="22" rx="5" fill="#eef1f6"/>
+<text x="439" y="341.5" font-size="12.5" fill="#2a3342" font-weight="400" text-anchor="start" class="m">Redis</text>
+<rect x="624" y="112" width="223" height="95" rx="9" fill="#fff" stroke="#c3c9d3" />
+<text x="639" y="140" font-size="15.5" fill="#0f1729" font-weight="600" text-anchor="start">identity-service</text>
+<text x="639" y="162" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">Accounts, permissions</text>
+<rect x="639" y="174" width="99.0" height="22" rx="5" fill="#eef1f6"/>
+<text x="647" y="189.5" font-size="12.5" fill="#2a3342" font-weight="400" text-anchor="start" class="m">identity-db</text>
+<rect x="744.05" y="174" width="53.8" height="22" rx="5" fill="#eef1f6"/>
+<text x="752.05" y="189.5" font-size="12.5" fill="#2a3342" font-weight="400" text-anchor="start" class="m">Redis</text>
+<rect x="624" y="236" width="223" height="131" rx="9" fill="#fff" stroke="#c3c9d3" />
+<text x="639" y="264" font-size="15.5" fill="#0049a8" font-weight="600" text-anchor="start">submission-service</text>
+<text x="639" y="286" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">Intake, outbox, verdicts over SSE</text>
+<rect x="639" y="333" width="114.1" height="22" rx="5" fill="#eef1f6"/>
+<text x="647" y="348.5" font-size="12.5" fill="#2a3342" font-weight="400" text-anchor="start" class="m">submission-db</text>
+<rect x="759.15" y="333" width="53.8" height="22" rx="5" fill="#eef1f6"/>
+<text x="767.15" y="348.5" font-size="12.5" fill="#2a3342" font-weight="400" text-anchor="start" class="m">Redis</text>
+<rect x="624" y="412" width="223" height="95" rx="9" fill="#fff" stroke="#c3c9d3" />
+<text x="639" y="440" font-size="15.5" fill="#0f1729" font-weight="600" text-anchor="start">problem-service</text>
+<text x="639" y="462" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">Problems, test data, stats</text>
+<rect x="639" y="474" width="91.5" height="22" rx="5" fill="#eef1f6"/>
+<text x="647" y="489.5" font-size="12.5" fill="#2a3342" font-weight="400" text-anchor="start" class="m">problem-db</text>
+<rect x="736.5" y="474" width="53.8" height="22" rx="5" fill="#eef1f6"/>
+<text x="744.5" y="489.5" font-size="12.5" fill="#2a3342" font-weight="400" text-anchor="start" class="m">MinIO</text>
+<rect x="912" y="112" width="187" height="395" rx="9" fill="#fff" stroke="#c3c9d3" />
+<text x="927" y="140" font-size="15.5" fill="#0f1729" font-weight="600" text-anchor="start">Kafka</text>
+<text x="927" y="162" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">Separates taking a</text>
+<text x="927" y="179" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">submission from judging it</text>
+<text x="927" y="222" font-size="12.5" fill="#525c6b" font-weight="400" text-anchor="start">Judging</text>
+<text x="927" y="382" font-size="12.5" fill="#525c6b" font-weight="400" text-anchor="start">Run and stats</text>
+<rect x="921" y="240" width="169" height="24" rx="5" fill="#e0eefe"/>
+<text x="927" y="256.5" font-size="13" fill="#0049a8" font-weight="400" text-anchor="start" class="m">submission.requested</text>
+<text x="927" y="286.5" font-size="13" fill="#1d2635" font-weight="400" text-anchor="start" class="m">submission.started</text>
+<text x="927" y="314.5" font-size="13" fill="#1d2635" font-weight="400" text-anchor="start" class="m">submission.progress</text>
+<rect x="921" y="330" width="169" height="24" rx="5" fill="#e0eefe"/>
+<text x="927" y="346.5" font-size="13" fill="#0049a8" font-weight="400" text-anchor="start" class="m">submission.judged</text>
+<text x="927" y="416.5" font-size="13" fill="#1d2635" font-weight="400" text-anchor="start" class="m">run.requested</text>
+<text x="927" y="448.5" font-size="13" fill="#1d2635" font-weight="400" text-anchor="start" class="m">run.judged</text>
+<text x="927" y="482.5" font-size="13" fill="#1d2635" font-weight="400" text-anchor="start" class="m">oj.submission.events</text>
+<rect x="1164" y="111" width="416" height="261" rx="13" fill="#fff" stroke="#c3c9d3" filter="url(#sh)"/>
+<text x="1180" y="142" font-size="20" fill="#0f1729" font-weight="600" text-anchor="start">Judge pod</text>
+<text x="1180" y="165" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">1 to 4 replicas, scaled by KEDA on queue lag</text>
+<rect x="1180" y="184" width="142" height="172" rx="9" fill="#f7fafd" stroke="#dde2ea" />
+<text x="1194" y="211" font-size="15.5" fill="#0f1729" font-weight="600" text-anchor="start">judge-worker</text>
+<text x="1194" y="233" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">Fetches tests,</text>
+<text x="1194" y="250" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">reports each case</text>
+<rect x="1194" y="320" width="53.8" height="22" rx="5" fill="#eef1f6"/>
+<text x="1202" y="335.5" font-size="12.5" fill="#2a3342" font-weight="400" text-anchor="start" class="m">MinIO</text>
+<rect x="1376" y="184" width="188" height="172" rx="9" fill="#0060d1" stroke="#0060d1" />
+<text x="1390" y="211" font-size="15.5" fill="#fff" font-weight="600" text-anchor="start">judge-server</text>
+<text x="1390" y="233" font-size="14" fill="#dbe9fc" font-weight="400" text-anchor="start">Go, runs user code</text>
+<text x="1390" y="265" font-size="12.5" fill="#dbe9fc" font-weight="400" text-anchor="start">C, C++, Python</text>
+<text x="1550" y="265" font-size="12.5" fill="#fff" font-weight="500" text-anchor="end">seccomp</text>
+<text x="1390" y="289" font-size="12.5" fill="#dbe9fc" font-weight="400" text-anchor="start">Java</text>
+<text x="1550" y="289" font-size="12.5" fill="#fff" font-weight="500" text-anchor="end">Security Manager</text>
+<text x="1390" y="313" font-size="12.5" fill="#dbe9fc" font-weight="400" text-anchor="start">Go</text>
+<text x="1550" y="313" font-size="12.5" fill="#fff" font-weight="500" text-anchor="end">import allowlist</text>
+<text x="1390" y="337" font-size="12.5" fill="#dbe9fc" font-weight="400" text-anchor="start">JavaScript, PHP</text>
+<text x="1550" y="337" font-size="12.5" fill="#fff" font-weight="500" text-anchor="end">no network</text>
+<rect x="1164" y="392" width="416" height="115" rx="9" fill="#fff" stroke="#c3c9d3" />
+<text x="1180" y="424" font-size="15.5" fill="#0f1729" font-weight="600" text-anchor="start">Run pod</text>
+<text x="1180" y="447" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">run-worker and judge-server, for the Run button</text>
+<text x="1180" y="467" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">1 to 2 replicas, a separate lane from submissions</text>
+<path d="M159 276H224" fill="none" stroke="#0060d1" stroke-width="2" marker-end="url(#b)"/>
+<rect x="168.0" y="266" width="48.0" height="20" rx="10" fill="#fff" stroke="#dfe3ea"/>
+<text x="192" y="279.8" font-size="10.8" fill="#0f1729" font-weight="500" text-anchor="middle">HTTPS</text>
+<path d="M351 276H416" fill="none" stroke="#0060d1" stroke-width="2" marker-end="url(#b)"/>
+<rect x="362.3" y="266" width="41.4" height="20" rx="10" fill="#fff" stroke="#dfe3ea"/>
+<text x="383" y="279.8" font-size="10.8" fill="#0f1729" font-weight="500" text-anchor="middle">/api</text>
+<path d="M551 276H624" fill="none" stroke="#0060d1" stroke-width="2" marker-end="url(#b)"/>
+<rect x="559.7" y="266" width="54.6" height="20" rx="10" fill="#fff" stroke="#dfe3ea"/>
+<text x="587" y="279.8" font-size="10.8" fill="#0f1729" font-weight="500" text-anchor="middle">submit</text>
+<path d="M224 328H159" fill="none" stroke="#0060d1" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#b)"/>
+<rect x="174.6" y="318" width="34.8" height="20" rx="10" fill="#fff" stroke="#dfe3ea"/>
+<text x="192" y="331.8" font-size="10.8" fill="#0f1729" font-weight="500" text-anchor="middle">SSE</text>
+<path d="M416 328H351" fill="none" stroke="#0060d1" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#b)"/>
+<path d="M624 328H551" fill="none" stroke="#0060d1" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#b)"/>
+<path d="M847 252H912" fill="none" stroke="#0060d1" stroke-width="2" marker-end="url(#b)"/>
+<path d="M1099 252H1164" fill="none" stroke="#0060d1" stroke-width="2" marker-end="url(#b)"/>
+<path d="M1164 342H1099" fill="none" stroke="#0060d1" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#b)"/>
+<path d="M912 342H847" fill="none" stroke="#0060d1" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#b)"/>
+<path d="M1322 268H1376" fill="none" stroke="#0060d1" stroke-width="2" marker-end="url(#b)"/>
+<rect x="1327.3" y="258" width="41.4" height="20" rx="10" fill="#fff" stroke="#dfe3ea"/>
+<text x="1348" y="271.8" font-size="10.8" fill="#0f1729" font-weight="500" text-anchor="middle">gRPC</text>
+<path d="M287.5 242V187" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M484 242V169Q484 159 494 159H624" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M484 361V450Q484 460 494 460H624" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M735 367V412" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<rect x="714.3" y="379" width="41.4" height="20" rx="10" fill="#fff" stroke="#dfe3ea"/>
+<text x="735" y="392.8" font-size="10.8" fill="#0f1729" font-weight="500" text-anchor="middle">gRPC</text>
+<path d="M1164 282H1099" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M1164 310H1099" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M912 282H847" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M912 310H847" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M847 352H881Q891 352 891 362V402Q891 412 901 412H912" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M912 444H875Q865 444 865 434V371Q865 361 855 361H847" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M1099 412H1164" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M1164 444H1099" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M912 478H847" fill="none" stroke="#8a9099" stroke-width="1.6" marker-end="url(#g)"/>
+<path d="M36 420H70" stroke="#0060d1" stroke-width="2"/>
+<text x="80" y="424.5" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">Submission request</text>
+<path d="M36 446H70" stroke="#0060d1" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="80" y="450.5" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">Verdict coming back</text>
+<path d="M36 472H70" stroke="#8a9099" stroke-width="2"/>
+<text x="80" y="476.5" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">Other flows</text>
+<rect x="36" y="490" width="34" height="22" rx="5" fill="#eef1f6"/>
+<text x="53" y="504.5" font-size="10.5" fill="#2a3342" font-weight="400" text-anchor="middle" class="m">chip</text>
+<text x="80" y="505.5" font-size="13.4" fill="#525c6b" font-weight="400" text-anchor="start">A service's dependency</text>
+<path d="M36 546H1580" stroke="#c3c9d3"/>
+<text x="36" y="577" font-size="14.5" fill="#0f1729" font-weight="600" text-anchor="start">Postgres</text>
+<text x="36" y="598" font-size="13.5" fill="#525c6b" font-weight="400" text-anchor="start">One database per service</text>
+<text x="350" y="577" font-size="14.5" fill="#0f1729" font-weight="600" text-anchor="start">Redis</text>
+<text x="350" y="598" font-size="13.5" fill="#525c6b" font-weight="400" text-anchor="start">Cooldowns, verdict fan-out, token revocation</text>
+<text x="665" y="577" font-size="14.5" fill="#0f1729" font-weight="600" text-anchor="start">MinIO</text>
+<text x="665" y="598" font-size="13.5" fill="#525c6b" font-weight="400" text-anchor="start">Versioned test bundles</text>
+<text x="979" y="577" font-size="14.5" fill="#0f1729" font-weight="600" text-anchor="start">Observability</text>
+<text x="979" y="598" font-size="13.5" fill="#525c6b" font-weight="400" text-anchor="start">Prometheus, Grafana, Alertmanager, Jaeger</text>
+<text x="1294" y="577" font-size="14.5" fill="#0f1729" font-weight="600" text-anchor="start">Security</text>
+<text x="1294" y="598" font-size="13.5" fill="#525c6b" font-weight="400" text-anchor="start">mTLS between services, NetworkPolicy, Vault</text>
+</svg>
